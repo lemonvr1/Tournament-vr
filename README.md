@@ -1,1 +1,2 @@
-# Tournament-vr
+# Tournament VR practice prototype
+Serve this folder on HTTPS (or localhost for desktop). Requires internet for Three.js CDN. Open index.html through the server, select AI on/off, then Start practice. Enter VR using the browser VR button on a supported headset. Desktop controls are listed in the interface; left XR thumbstick provides locomotion. AI is local scripted movement, not a language model. Season selector is a placeholder: only Red Light Green Light is implemented. Assistance is a proximity-based prototype for the player's crawl speed, not a complete two-player system. No networking, arm synchronization, purchases, other rounds, rebellion, or progression yet. No headset or browser runtime test has been performed. Original generic block models. 
