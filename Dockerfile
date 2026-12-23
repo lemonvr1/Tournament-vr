@@ -1,4 +1,5 @@
-FROM nginx:alpine
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY index.html game.js /usr/share/nginx/html/
+FROM python:3.12-slim
+WORKDIR /app
+COPY . .
 EXPOSE 8080
+CMD ["python", "server.py"]
